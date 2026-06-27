@@ -1,0 +1,340 @@
+:root {
+    --mgn-l-r-d: 40px;
+    --mgn-t-b-d: 20px;
+    
+    
+    --mgn-l-r-t: 20px;
+    --mgn-t-b-t: 10px;
+    
+    
+    --mgn-l-r-m: 15px;
+    --mgn-t-b-m: 8px;
+
+    --brdr-d: 25px;
+
+    --brdr-t: 20px;
+
+    --brdr-m: 15px;
+    
+    --gp-d: 20px;
+    
+    --gp-t: 15px;
+    
+    --gp-m: 10px;
+    
+    --h1: 100px;
+    --h2: 200px;
+    --h3: 300px;
+    --h4: 400px;
+}
+
+body {
+    color: black;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 0;
+    padding: 20px;
+}
+section {
+    border: 2px solid black;
+    border-radius: 25px;
+    margin: 20px 40px;
+    padding: 10px 20px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+    
+a {
+    color: black;
+    text-decoration: none;
+    gap: 20px;
+}
+
+a:hover {
+    text-decoration: line-through;
+}
+
+header, h2, footer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding: 15px;
+}
+
+input, textarea {
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 7px;
+    resize: none;
+    margin: 10px;
+}
+
+.PS {
+    font-size: 12px;
+    color: gray;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+button[type="submit"] {
+    display: block;
+    margin: 20px auto;
+    height: 50px;
+    width: 150px;
+    color: white;
+    background-color: #0bda0b;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+button[type="submit"]:hover {
+    transform: scale(1.05);
+    background-color: #2dff2d;
+}
+
+button[type="submit"]:active {
+    transform: scale(0.95);
+    background-color: #00ac00;
+}
+
+details {
+    border: 1px solid black;
+    margin: 15px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.downloads {
+    border: 1px solid black;
+    background-color: rgb(50, 50, 253);
+    display: inline-block;
+    padding: 15px 20px;
+    margin: 5px 0;
+    color: white !important;
+    border-radius: 10px;
+}
+
+.downloads-page h2, .downloads-page h3, .downloads-page h4 {
+    text-align: left;
+    width: 100%;
+}
+
+@media (min-width: 1025px) {
+    p {
+        font-size: 18px;
+    }
+
+    a {
+        margin-left: var(--mgn-l-r-d);
+        margin-right: var(--mgn-l-r-d);
+    }
+
+    input, textarea {
+        margin-top: var(--mgn-t-b-d);
+        margin-bottom: var(--mgn-t-b-d);
+        min-width: var(--h1);
+        max-width: var(--h2);
+    }
+
+    details, fieldset, .downloads {
+        border-radius: var(--brdr-d);
+    }
+    
+    fieldset {
+      margin-bottom: var(--gp-d);
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    p {
+        font-size: 16px;
+    }
+
+    a {
+        margin-left: var(--mgn-l-r-t);
+        margin-right: var(--mgn-l-r-t);
+    }
+
+    input, textarea {
+        margin-top: var(--mgn-t-b-t);
+        margin-bottom: var(--mgn-t-b-t);
+        min-width: var(--h2);
+        max-width: var(--h3);
+    }
+
+    details, fieldset, .downloads {
+        border-radius: var(--brdr-t);
+    }
+    
+    fieldset {
+      margin-bottom: var(--gp-t);
+    }
+}
+
+@media (max-width: 768px) {
+    p {
+        font-size: 14px;
+    }
+
+    a {
+        margin-left: var(--mgn-l-r-m);
+        margin-right: var(--mgn-l-r-m);
+    }
+
+    input, textarea {
+        margin-top: var(--mgn-t-b-m);
+        margin-bottom: var(--mgn-t-b-m);
+        min-width: var(--h3);
+        max-width: var(--h4);
+    }
+
+    details, fieldset, .downloads {
+        border-radius: var(--brdr-m);
+    }
+    
+    fieldset {
+      margin-bottom: var(--gp-m);
+    }
+}
+
+body.dark-theme {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark-theme section, body.dark-theme details, body.dark-theme input, body.dark-theme textarea, body.dark-theme fieldset {
+    border-color: #555;
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+
+body.dark-theme header a, body.dark-theme footer a, body.dark-theme nav a {
+    color: #FFFFFF;
+}
+
+body.dark-theme .downloads {
+    background-color: #3a3a8a;
+    border-color: #555;
+    color: white !important;
+}
+
+body.dark-theme button {
+    background-color: #2d7a2d;
+    border-color: #555;
+}
+
+body.dark-theme button:hover {
+    background-color: #3a9a3a;
+}
+
+body.dark-theme .PS {
+    color: #aaa;
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #333;
+    color: white;
+    border: 2px solid #555;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+body.dark-theme #theme-toggle {
+    background-color: #f0f0f0;
+    color: #222;
+    border-color: #aaa;
+}
+
+#download-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+#download-modal.show {
+    display: flex;
+}
+
+#download-modal-content {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 20px;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme #download-modal-content {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+
+#download-modal-content .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #888;
+    background: none;
+    border: none;
+    width: auto;
+    height: auto;
+    padding: 0 5px;
+}
+
+#download-modal-content .close-btn:hover {
+    color: #ff4444;
+    transform: scale(1.2);
+}
+
+#download-modal-content .contacts {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#download-modal-content .contacts a {
+    color: white !important;
+    text-decoration: underline;
+}
+
+body.dark-theme #download-modal-content .contacts a {
+    color: white !important;
+    text-decoration: underline;
+}
